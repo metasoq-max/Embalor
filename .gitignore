@@ -1,0 +1,3 @@
+/database/embalor.sqlite
+/uploads/*
+!/uploads/.gitkeep
