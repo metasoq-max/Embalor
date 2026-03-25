@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Embalor | تصميم الأومبلاج</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <h1>Embalor</h1>
+        <a href="#order" class="btn btn-light">ابدأ طلبك الآن</a>
+      </nav>
+      <div class="hero-content">
+        <p class="tag">من الفكرة إلى أومبلاج جاهز للإنتاج</p>
+        <h2>منصة عربية لطلب تصميم وإنشاء الأومبلاج</h2>
+        <p>
+          اختر طريقتك: ارفع تصميمك لتحويله إلى نموذج ثلاثي الأبعاد للمعاينة والتعديل،
+          أو دع فريق Embalor يصمم لك أومبلاجًا احترافيًا يناسب منتجك.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="cards" id="order">
+        <article class="card">
+          <h3>الخيار الأول: لديك تصميم جاهز</h3>
+          <p>
+            ارفع ملف التصميم، جرّب المعاينة ثلاثية الأبعاد، عدّل اللون والمقاسات، ثم أرسل
+            الطلب مباشرة للتنفيذ أو للتواصل.
+          </p>
+          <ul>
+            <li>رفع التصميم (PNG / JPG)</li>
+            <li>معاينة 3D فورية</li>
+            <li>تعديل المقاسات واللون قبل الإرسال</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>الخيار الثاني: أريد فريق Embalor يصمم لي</h3>
+          <p>
+            إذا لم يكن لديك تصميم، اترك لنا تفاصيل منتجك وسوقك المستهدف، وسيتواصل معك
+            الفريق لصناعة أومبلاج مناسب لهوية علامتك.
+          </p>
+          <ul>
+            <li>استشارة مع فريق التصميم</li>
+            <li>اقتراح شكل وخامات الأومبلاج</li>
+            <li>متابعة من الفكرة حتى التنفيذ</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="preview-section">
+        <div class="preview-panel">
+          <h3>معاينة الأومبلاج ثلاثية الأبعاد</h3>
+          <p>حمّل صورة التصميم ثم عدّل الإعدادات لمعاينة شكل الأومبلاج.</p>
+
+          <div class="controls">
+            <label>
+              صورة التصميم
+              <input type="file" id="designUpload" accept="image/png, image/jpeg" />
+            </label>
+
+            <label>
+              لون الصندوق
+              <input type="color" id="boxColor" value="#0f766e" />
+            </label>
+
+            <label>
+              عرض الأومبلاج
+              <input type="range" id="boxWidth" min="140" max="280" value="200" />
+            </label>
+
+            <label>
+              ارتفاع الأومبلاج
+              <input type="range" id="boxHeight" min="100" max="240" value="150" />
+            </label>
+
+            <label>
+              عمق الأومبلاج
+              <input type="range" id="boxDepth" min="80" max="240" value="120" />
+            </label>
+          </div>
+        </div>
+
+        <div class="viewer">
+          <div class="scene">
+            <div class="box" id="box3d">
+              <div class="face front"></div>
+              <div class="face back"></div>
+              <div class="face right"></div>
+              <div class="face left"></div>
+              <div class="face top"></div>
+              <div class="face bottom"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="forms">
+        <div class="form-card">
+          <h3>إرسال طلب تنفيذ التصميم</h3>
+          <form id="productionForm">
+            <input type="text" name="name" placeholder="الاسم الكامل" required />
+            <input type="tel" name="phone" placeholder="رقم الهاتف" required />
+            <input type="text" name="product" placeholder="نوع المنتج" required />
+            <textarea
+              name="notes"
+              placeholder="ملاحظات إضافية حول المقاسات أو الخامات"
+            ></textarea>
+            <button class="btn" type="submit">إرسال طلب التنفيذ</button>
+          </form>
+        </div>
+
+        <div class="form-card">
+          <h3>طلب تواصل مع فريق التصميم</h3>
+          <form id="contactForm">
+            <input type="text" name="company" placeholder="اسم الشركة / المشروع" required />
+            <input type="text" name="name" placeholder="اسم المسؤول" required />
+            <input type="tel" name="phone" placeholder="رقم الهاتف" required />
+            <textarea
+              name="brief"
+              placeholder="صف المنتج، الفئة المستهدفة، ونوع الأومبلاج المطلوب"
+              required
+            ></textarea>
+            <button class="btn" type="submit">طلب تواصل</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="requests-log">
+        <h3>آخر الطلبات المرسلة (عرض تجريبي)</h3>
+        <ul id="requestsList"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Embalor - كل الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
